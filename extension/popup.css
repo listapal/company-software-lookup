@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --bg: #fff; --ink: #1d2433; --soft: #5c6575; --edge: #e6e9ee; --fill: #f3f5f8; --blue: #1b64be }
+@media (prefers-color-scheme: dark) { :root { --bg: #16181c; --ink: #e6e8ec; --soft: #a0a7b4; --edge: #2a2e35; --fill: #1f2328; --blue: #84b9f3 } }
+* { box-sizing: border-box }
+body { width: 380px; margin: 0; padding: 20px; background: var(--bg); color: var(--ink); font: 14px/20px Inter, "Segoe UI", system-ui, -apple-system, sans-serif }
+h1 { margin: 0; font-size: 20px; line-height: 26px; font-weight: 600; letter-spacing: -.015em; overflow-wrap: anywhere }
+h2 { margin: 20px 0 4px; font-size: 13px; line-height: 20px; font-weight: 500; color: var(--soft) }
+p { margin: 2px 0 0 } .soft, .wait { color: var(--soft) }
+ul { list-style: none; margin: 0; padding: 0 } li { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; border-bottom: 1px solid var(--edge) } li:last-child { border: 0 } li span { color: var(--soft); text-align: right }
+a { color: var(--blue) } li a, li b { flex: none; max-width: 60%; color: inherit; font-weight: 500; text-decoration: none } li a:hover { color: var(--blue); text-decoration: underline }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px } .tags span { padding: 3px 9px; border-radius: 7px; background: var(--fill) }
+.go { display: block; margin: 12px 0 0; padding: 9px 16px; border-radius: 9px; background: var(--ink); color: var(--bg); font-weight: 500; text-align: center; text-decoration: none } .go:hover { opacity: .88 }
+form { margin: 20px 0 0 } input { width: 100%; padding: 9px 12px; border: 1px solid var(--edge); border-radius: 9px; background: var(--bg); color: inherit; font: inherit }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 3px } input:focus-visible { outline-offset: 0; border-radius: 9px }

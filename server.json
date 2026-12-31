@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.pages.listapal/company-software",
+  "title": "Company Software Lookup: free tech stack data",
+  "description": "See what software a company uses, who uses a tool, and who is hiring. Free, no key or sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://listapal.pages.dev/free-company-api",
+  "icons": [ { "src": "https://listapal.pages.dev/img/icon.png", "mimeType": "image/png" } ],
+  "remotes": [ { "type": "streamable-http", "url": "https://listapal.pages.dev/mcp" } ]
+}

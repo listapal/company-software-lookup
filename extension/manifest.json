@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Company Software Lookup by Listapal",
+  "short_name": "Software Lookup",
+  "version": "1.0.0",
+  "description": "See which software a company uses, from its website, job ads and domain records. Works on company sites, job boards and LinkedIn.",
+  "homepage_url": "https://listapal.pages.dev/company-software-lookup",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "What software does this company use?",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "minimum_chrome_version": "110"
+}
