@@ -38,6 +38,22 @@ Then ask:
 - Which companies use Snowflake?
 - I have a call with HelloFresh tomorrow. Which tools do they work with?
 
+## As skills for AI agents
+
+Three skills that use the free lookup: **company-software-lookup**, **meeting-prep** for a sales call or an interview, and **find-sales-leads**.
+
+In Claude Code:
+
+```
+/plugin install company-lookup --marketplace listapal/company-software-lookup
+```
+
+In Codex, Cursor, Gemini CLI, GitHub Copilot and others:
+
+```
+npx skills add listapal/company-software-lookup
+```
+
 ## As an API
 
 ```

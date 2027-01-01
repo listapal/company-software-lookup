@@ -1,0 +1,16 @@
+{
+  "name": "listapal",
+  "description": "Free company research for AI assistants, by Listapal.",
+  "owner": {
+    "name": "Listapal",
+    "url": "https://listapal.pages.dev"
+  },
+  "plugins": [
+    {
+      "name": "company-lookup",
+      "source": "./plugin",
+      "description": "See which software a company uses, prepare for a meeting and find companies to sell to. Free, no key.",
+      "category": "productivity"
+    }
+  ]
+}

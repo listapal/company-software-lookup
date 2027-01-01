@@ -1,0 +1,10 @@
+{
+  "name": "company-lookup",
+  "version": "1.0.0",
+  "description": "See which software a company uses, prepare for a meeting and find companies to sell to. Free, no key.",
+  "author": { "name": "Listapal", "url": "https://listapal.pages.dev" },
+  "homepage": "https://listapal.pages.dev/company-software-lookup",
+  "repository": "https://github.com/listapal/company-software-lookup",
+  "license": "MIT",
+  "keywords": ["sales", "research", "tech-stack", "technographics", "interview"]
+}
