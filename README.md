@@ -8,7 +8,9 @@ The data comes from the company itself: its job ads, its website and its public 
 
 ## For AI assistants (MCP)
 
-Add this address as a connector in Claude, ChatGPT, Cursor or any other app that takes MCP servers:
+**[Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Listapal&connectorUrl=https%3A%2F%2Flistapal.pages.dev%2Fmcp)**, **[add to Cursor](https://cursor.com/en/install-mcp?name=Listapal&config=eyJ1cmwiOiJodHRwczovL2xpc3RhcGFsLnBhZ2VzLmRldi9tY3AifQ%3D%3D)** or **[add to VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522listapal%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Flistapal.pages.dev%252Fmcp%2522%257D)** with one click.
+
+In ChatGPT and other apps that take MCP servers, add this address as a connector:
 
 ```
 https://listapal.pages.dev/mcp
