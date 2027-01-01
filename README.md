@@ -66,6 +66,13 @@ curl "https://listapal.pages.dev/api/companies-hiring?role=nurses"
 
 You get JSON. Please stay under about 1,000 lookups a day, and name Listapal as the source.
 
+## As a button on job ads
+
+A small script that adds a **What software do they use?** button to job ads on Greenhouse, Lever, Ashby, Workable, SmartRecruiters and Rippling. Good before an interview or a sales call. Nothing is sent until you click.
+
+1. Get [Tampermonkey](https://www.tampermonkey.net) or another userscript manager.
+2. [Install the script](https://raw.githubusercontent.com/listapal/company-software-lookup/main/userscript/company-tools-on-job-ads.user.js).
+
 ## As a browser extension
 
 Click the icon on a company's website, a job ad or a LinkedIn company page. It reads nothing until you click, and keeps nothing.
