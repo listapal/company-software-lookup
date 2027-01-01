@@ -91,4 +91,4 @@ A job ad can name software that a company connects to, or uses for a client. Tha
 
 The free lookup shows the main tools of each company. [Listapal Finder](https://listapal.pages.dev/finder) shows every tool with a link to the proof, and finds companies by the software they use, size, country and industry. It costs $149 once.
 
-Free lists: [company-tech-stacks](https://github.com/listapal/company-tech-stacks)
+Free lists: [company-tech-stacks](https://github.com/listapal/company-tech-stacks) and [visa-sponsorship-jobs](https://github.com/listapal/visa-sponsorship-jobs)
